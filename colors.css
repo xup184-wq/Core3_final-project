@@ -1,0 +1,17 @@
+.home{background:linear-gradient(90deg,rgba(245,245,239,.91),rgba(245,245,239,.46)),url('assets/reference.png') center center / cover;color:#24221f}
+.home h1{text-shadow:5px 5px 0 rgba(237,0,118,.28)}
+.home .overline{color:#b0005a}
+.home .dot-field{background-image:radial-gradient(circle,var(--pink) 0 10px,transparent 11px);opacity:.42}
+.home .hero-side{-webkit-text-stroke:1px var(--pink)}
+.home-question{border-color:var(--pink)}
+.camera-chapter{background:var(--pink);color:var(--white)}
+.camera-chapter:not(.camera-active) #scene{visibility:hidden}
+.camera-chapter:not(.camera-active) .camera-intro .overline,.camera-chapter:not(.camera-active) .camera-intro h2 span{color:var(--white)}
+.camera-chapter:not(.camera-active) .primary{background:var(--white);color:var(--pink);border-color:var(--white)}
+.camera-chapter:not(.camera-active) .live-label i{background:var(--white)}
+body.camera-mode .home{background:transparent}
+body.camera-mode .home-copy,body.camera-mode .sound-log,body.camera-mode .story-block p,body.camera-mode .story-prose{background:rgba(237,0,118,.38)}
+body.camera-mode .dot-field{background-image:radial-gradient(circle,var(--pink) 0 10px,transparent 11px);opacity:.65}
+body.camera-mode .dots{background-image:radial-gradient(circle,var(--pink) 0 13px,transparent 14px);opacity:.65}
+body.camera-mode .tools,body.camera-mode .settings,body.camera-mode .notice{background:rgba(237,0,118,.38)}
+@media(max-width:650px){.home .dot-field,body.camera-mode .dot-field{background-image:radial-gradient(circle,var(--pink) 0 6px,transparent 7px)}body.camera-mode .dots{background-image:radial-gradient(circle,var(--pink) 0 8px,transparent 9px)}}
