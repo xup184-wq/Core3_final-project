@@ -1,3 +1,0 @@
-body.camera-mode #tools{top:calc(max(20px,env(safe-area-inset-top)) + 62px);bottom:auto;transform:none}
-body.camera-mode #settings{top:calc(max(20px,env(safe-area-inset-top)) + 62px);bottom:auto;transform:none}
-@media(max-width:650px){body.camera-mode #tools{top:calc(max(12px,env(safe-area-inset-top)) + 58px);bottom:auto}body.camera-mode #settings{top:calc(max(12px,env(safe-area-inset-top)) + 58px);bottom:auto}}
