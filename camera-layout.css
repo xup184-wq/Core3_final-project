@@ -1,5 +1,0 @@
-body.camera-mode .camera-chapter{height:0;min-height:0;overflow:hidden}
-body.camera-mode #tools{position:fixed;z-index:19;left:auto;right:max(24px,env(safe-area-inset-right));top:50%;bottom:auto;transform:translateY(-50%);display:flex;flex-direction:column;align-items:stretch;width:max-content;max-width:calc(100vw - 30px)}
-body.camera-mode #tools button{text-align:left;min-height:44px}
-body.camera-mode #settings{position:fixed;z-index:19;left:auto;right:max(180px,calc(env(safe-area-inset-right) + 160px));top:50%;bottom:auto;transform:translateY(-50%);width:min(270px,calc(100vw - 190px))}
-@media(max-width:650px){body.camera-mode #tools{right:max(12px,env(safe-area-inset-right));top:auto;bottom:max(24px,env(safe-area-inset-bottom));transform:none}body.camera-mode #tools button{font-size:11px;padding:10px}body.camera-mode #settings{top:auto;bottom:max(24px,env(safe-area-inset-bottom));right:145px;transform:none;width:min(220px,calc(100vw - 160px));padding:15px}}
